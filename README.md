@@ -1,5 +1,12 @@
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas na **FIAP**.
-- 🌱 Em transição de carreira, focado em aprender, colaborar e crescer.
+- 🌱 Advogado e desenvolvedor em formação
+
+ ## 📚 Estudando
+
+- Python e engenharia de software
+- RAG, embeddings e avaliação de LLMs
+- Busca híbrida com Elasticsearch
+- Docker e arquitetura de sistemas
 
 
 ## 📫 Como me encontrar
